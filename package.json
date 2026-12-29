@@ -1,0 +1,26 @@
+{
+  "name": "rokaware",
+  "type": "module",
+  "private": true,
+  "packageManager": "pnpm@11.17.0",
+  "scripts": {
+    "dev": "nuxt dev",
+    "build": "nuxt generate",
+    "generate": "nuxt generate",
+    "preview": "nuxt preview",
+    "preview:cf": "nuxt generate && wrangler pages dev",
+    "deploy": "nuxt generate && wrangler pages deploy",
+    "typecheck": "nuxt typecheck",
+    "postinstall": "nuxt prepare"
+  },
+  "dependencies": {
+    "nitro": "latest",
+    "nuxt": "5.0.0-alpha.1",
+    "vue": "^3.5.46"
+  },
+  "devDependencies": {
+    "typescript": "^5.9.3",
+    "vue-tsc": "^3.2.6",
+    "wrangler": "^4.177.0"
+  }
+}
